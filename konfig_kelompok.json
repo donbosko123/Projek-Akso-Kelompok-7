@@ -1,0 +1,45 @@
+{
+  "kelompok": 7,
+  "anggota": [
+    "Don Bosko Kevin Sitanggang",
+    "26031554019Anisa Dwi Pratiwi",
+    "26031554157Nira Oktavia Agusna",
+    "26031554014"
+  ],
+  "konfig": {
+    "seed": 7654,
+    "n_file": 500,
+    "delay_ms": [
+      50,
+      250
+    ],
+    "ukuran_kb": [
+      50,
+      150
+    ],
+    "n_gambar": 750,
+    "sisi_gambar": 150,
+    "ambang": 200,
+    "worker": [
+      1,
+      2,
+      4,
+      8,
+      16,
+      32,
+      64
+    ],
+    "ulangan": 5,
+    "metode_start": "spawn",
+    "mode_uji_cepat": false
+  },
+  "konfig_id": "fd707358",
+  "spek": {
+    "python": "3.14.4",
+    "os": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+    "cpu_logis": 8,
+    "cpu_fisik": 4,
+    "ram_gb": 3.7,
+    "gil_aktif": true
+  }
+}

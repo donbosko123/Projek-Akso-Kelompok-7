@@ -1,0 +1,41 @@
+{
+  "waktu": "2026-12-05T16:36:40",
+  "sidik": "66c416d2e0c8",
+  "hipotesis": {
+    "W1-V2": {
+      "prediksi": "lebih cepat",
+      "speedup_4_worker": 3.7,
+      "alasan": "W1 bersifat I/O-bound; saat satu thread menunggu respons HTTP (blocking I/O), GIL dilepas sehingga OS dapat menjadwalkan thread lain secara konkuren."
+    },
+    "W1-V3": {
+      "prediksi": "lebih cepat",
+      "speedup_4_worker": 3.3,
+      "alasan": "Keempat process dapat menunggu I/O jaringan secara bersamaan, tetapi speedup sedikit lebih rendah dari threading karena overhead pembuatan process dan IPC."
+    },
+    "W1-V4": {
+      "prediksi": "lebih cepat",
+      "speedup_4_worker": 3.8,
+      "alasan": "Event loop asyncio memakai I/O non-blocking (epoll) dalam satu thread untuk menangani 4 koneksi sekaligus dengan overhead context switch yang sangat kecil."
+    },
+    "W2-V2": {
+      "prediksi": "sama",
+      "speedup_4_worker": 0.95,
+      "alasan": "W2 adalah CPU-bound Python murni; karena adanya GIL, hanya satu thread yang dapat mengeksekusi bytecode pada satu waktu sehingga tidak terjadi paralelisme multi-core."
+    },
+    "W2-V3": {
+      "prediksi": "lebih cepat",
+      "speedup_4_worker": 3.4,
+      "alasan": "Setiap process memiliki interpreter dan GIL sendiri sehingga OS dapat mengeksekusi 4 tugas secara paralel pada core CPU yang berbeda, dikurangi sedikit overhead pool dan serialisasi."
+    },
+    "W2-V4a": {
+      "prediksi": "sama",
+      "speedup_4_worker": 0.98,
+      "alasan": "Coroutine biasa berjalan pada satu thread dan satu event loop; tanpa operasi non-blocking di dalam olah_gambar, tugas tetap dieksekusi bergantian secara sekuensial."
+    },
+    "W2-V4b": {
+      "prediksi": "lebih cepat",
+      "speedup_4_worker": 3.3,
+      "alasan": "run_in_executor memindahkan komputasi CPU-bound ke ProcessPoolExecutor sehingga bebas dari batasan GIL dan dapat berjalan paralel di beberapa core, dengan sedikit tambahan overhead event loop."
+    }
+  }
+}
