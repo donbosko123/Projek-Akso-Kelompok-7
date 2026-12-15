@@ -5,9 +5,9 @@ Analisis Perbandingan Kinerja Threading, Multiprocessing, dan Asyncio pada Beban
 Repository ini berisi kode program, data pengujian, grafik analisis, serta laporan evaluasi proyek akhir mata kuliah Arsitektur Komputer & Sistem Operasi (Kelas 2026C, Prodi S1 Sains Data, FMIPA UNESA).
 
 Anggota Kelompok 7
-Nira Oktavia Agusna** (26031554014)
-Don Bosko Kevin Sitanggang** (26031554019)
-Anisa Dwi Pratiwi** (26031554157)
+Nira Oktavia Agusna (26031554014)
+Don Bosko Kevin Sitanggang (26031554019)
+Anisa Dwi Pratiwi (26031554157)
 
 Daftar Berkas Utama:
 LAPORAN_PROYEK_AKHIR_AKSO_15hlm.pdf : Laporan evaluasi lengkap proyek akhir (15 halaman).
