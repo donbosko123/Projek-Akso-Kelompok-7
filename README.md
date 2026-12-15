@@ -10,7 +10,7 @@ Don Bosko Kevin Sitanggang (26031554019)
 Anisa Dwi Pratiwi (26031554157)
 
 Daftar Berkas Utama:
-LAPORAN_PROYEK_AKHIR_AKSO_15hlm.pdf : Laporan evaluasi lengkap proyek akhir (15 halaman).
+LAPORAN PROYEK AKSO KELOMPOK 7.pdf : Laporan evaluasi lengkap proyek akhir .
 Proyek_Arsitektur_Komputer_SO.ipynb : Notebook utama eksperimen, pengujian varian (V1–V4b), dan visualisasi hasil.
 tugas.py : Modul definisi beban kerja W1 (I/O-bound) dan W2 (CPU-bound Sobel 3×3).
 server_lokal.py` & `pemantau_lokal.py : Server HTTP lokal dan pemantau CPU per core serta memori (RSS) secara terisolasi.
